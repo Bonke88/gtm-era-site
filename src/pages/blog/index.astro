@@ -1,0 +1,96 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { Background } from '../../components/Background';
+
+const guides = await getCollection('guides');
+const sortedGuides = guides.sort((a, b) =>
+  b.data.publishDate.valueOf() - a.data.publishDate.valueOf()
+);
+---
+
+<BaseLayout
+  title="GTM Engineering Resources | GTM Era"
+  description="Deep-dive guides on building production-grade go-to-market systems. Sales automation, pipeline intelligence, and revenue infrastructure."
+>
+  <Background client:load className="via-muted to-muted/80">
+    <!-- Header Section -->
+    <section class="pt-32 pb-16 lg:pt-40 lg:pb-24">
+      <div class="container">
+        <div class="max-w-3xl mx-auto text-center space-y-6">
+          <h1 class="text-4xl tracking-tight md:text-5xl lg:text-6xl font-bold">
+            GTM Engineering Resources
+          </h1>
+          <p class="text-lg text-muted-foreground leading-relaxed">
+            Production-grade guides for building scalable go-to-market systems. Real implementations, technical depth.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Content -->
+    <section class="pb-24 lg:pb-32">
+      <div class="container">
+        {sortedGuides.length === 0 ? (
+          <div class="max-w-2xl mx-auto text-center space-y-6 py-16">
+            <div class="text-6xl mb-4">📚</div>
+            <h2 class="text-2xl md:text-3xl font-semibold">
+              Resources Coming Soon
+            </h2>
+            <p class="text-muted-foreground leading-relaxed">
+              We're crafting high-quality technical guides on GTM engineering. First articles will be published soon.
+            </p>
+            <div class="pt-6">
+              <a
+                href="/"
+                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-6"
+              >
+                ← Back to Homepage
+              </a>
+            </div>
+          </div>
+        ) : (
+          <div class="max-w-4xl mx-auto">
+            <div class="grid gap-8">
+              {sortedGuides.map((guide) => (
+                <article class="group relative rounded-2xl border bg-card p-8 transition-all hover:shadow-lg">
+                  <a href={`/blog/${guide.slug}`} class="block space-y-4">
+                    <div class="flex flex-wrap gap-2">
+                      <span class="inline-flex items-center rounded-md bg-primary/10 px-2.5 py-1 text-xs font-medium text-primary">
+                        {guide.data.tool}
+                      </span>
+                      <span class="inline-flex items-center rounded-md bg-muted px-2.5 py-1 text-xs font-medium">
+                        {guide.data.difficulty}
+                      </span>
+                      <span class="inline-flex items-center rounded-md bg-muted px-2.5 py-1 text-xs font-medium">
+                        {guide.data.timeToImplement} min read
+                      </span>
+                    </div>
+
+                    <h2 class="text-2xl font-semibold tracking-tight group-hover:text-primary transition-colors">
+                      {guide.data.title}
+                    </h2>
+
+                    <p class="text-muted-foreground leading-relaxed">
+                      {guide.data.description}
+                    </p>
+
+                    <div class="flex items-center gap-2 text-sm text-muted-foreground">
+                      <time datetime={guide.data.publishDate.toISOString()}>
+                        {guide.data.publishDate.toLocaleDateString('en-US', {
+                          year: 'numeric',
+                          month: 'long',
+                          day: 'numeric'
+                        })}
+                      </time>
+                    </div>
+                  </a>
+                </article>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </section>
+  </Background>
+</BaseLayout>

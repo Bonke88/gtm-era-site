@@ -1,0 +1,193 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { Background } from '../../components/Background';
+
+export async function getStaticPaths() {
+  const guides = await getCollection('guides');
+  return guides.map((guide) => ({
+    params: { slug: guide.slug },
+    props: { guide },
+  }));
+}
+
+const { guide } = Astro.props;
+const { Content } = await guide.render();
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  headline: guide.data.title,
+  description: guide.data.description,
+  datePublished: guide.data.publishDate.toISOString(),
+  dateModified: guide.data.lastUpdated.toISOString(),
+  author: {
+    "@type": "Organization",
+    name: "GTM Era"
+  },
+  publisher: {
+    "@type": "Organization",
+    name: "GTM Era"
+  }
+};
+---
+
+<BaseLayout
+  title={guide.data.title}
+  description={guide.data.description}
+  article={true}
+  schema={articleSchema}
+>
+  <Background client:load className="via-muted to-muted/80">
+    <!-- Article Header -->
+    <article class="pt-32 pb-24 lg:pt-40 lg:pb-32">
+      <div class="container">
+        <div class="max-w-3xl mx-auto">
+          <!-- Back Link -->
+          <a
+            href="/blog"
+            class="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors mb-8"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+            </svg>
+            Back to Resources
+          </a>
+
+          <!-- Article Meta -->
+          <div class="space-y-6 mb-12">
+            <div class="flex flex-wrap gap-2">
+              <span class="inline-flex items-center rounded-md bg-primary/10 px-3 py-1.5 text-sm font-medium text-primary">
+                {guide.data.tool}
+              </span>
+              <span class="inline-flex items-center rounded-md bg-muted px-3 py-1.5 text-sm font-medium">
+                {guide.data.useCase}
+              </span>
+              <span class="inline-flex items-center rounded-md bg-muted px-3 py-1.5 text-sm font-medium">
+                {guide.data.difficulty}
+              </span>
+              <span class="inline-flex items-center rounded-md bg-muted px-3 py-1.5 text-sm font-medium">
+                {guide.data.timeToImplement} min read
+              </span>
+            </div>
+
+            <h1 class="text-4xl tracking-tight md:text-5xl lg:text-6xl font-bold">
+              {guide.data.title}
+            </h1>
+
+            <p class="text-xl text-muted-foreground leading-relaxed">
+              {guide.data.description}
+            </p>
+
+            <div class="flex items-center gap-4 text-sm text-muted-foreground pt-4 border-t">
+              <time datetime={guide.data.publishDate.toISOString()}>
+                Published {guide.data.publishDate.toLocaleDateString('en-US', {
+                  year: 'numeric',
+                  month: 'long',
+                  day: 'numeric'
+                })}
+              </time>
+              {guide.data.lastUpdated.getTime() !== guide.data.publishDate.getTime() && (
+                <>
+                  <span>•</span>
+                  <time datetime={guide.data.lastUpdated.toISOString()}>
+                    Updated {guide.data.lastUpdated.toLocaleDateString('en-US', {
+                      year: 'numeric',
+                      month: 'long',
+                      day: 'numeric'
+                    })}
+                  </time>
+                </>
+              )}
+            </div>
+          </div>
+
+          <!-- Article Content -->
+          <div class="prose prose-lg max-w-none">
+            <Content />
+          </div>
+
+          <!-- Article Footer -->
+          <div class="mt-12 pt-8 border-t">
+            <a
+              href="/blog"
+              class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-6"
+            >
+              ← Back to All Resources
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </Background>
+</BaseLayout>
+
+<style is:global>
+  .prose {
+    color: hsl(var(--foreground));
+  }
+
+  .prose h2 {
+    @apply text-3xl font-semibold tracking-tight mt-12 mb-4;
+  }
+
+  .prose h3 {
+    @apply text-2xl font-semibold tracking-tight mt-8 mb-3;
+  }
+
+  .prose h4 {
+    @apply text-xl font-semibold tracking-tight mt-6 mb-2;
+  }
+
+  .prose p {
+    @apply text-muted-foreground leading-relaxed mb-6;
+  }
+
+  .prose ul, .prose ol {
+    @apply space-y-2 mb-6 text-muted-foreground;
+  }
+
+  .prose li {
+    @apply leading-relaxed;
+  }
+
+  .prose code {
+    @apply bg-muted px-1.5 py-0.5 rounded text-sm font-mono;
+  }
+
+  .prose pre {
+    @apply bg-muted p-4 rounded-lg overflow-x-auto mb-6;
+  }
+
+  .prose pre code {
+    @apply bg-transparent p-0;
+  }
+
+  .prose a {
+    @apply text-primary hover:underline;
+  }
+
+  .prose strong {
+    @apply font-semibold text-foreground;
+  }
+
+  .prose blockquote {
+    @apply border-l-4 border-primary pl-4 italic my-6 text-muted-foreground;
+  }
+
+  .prose img {
+    @apply rounded-lg shadow-md my-8;
+  }
+
+  .prose table {
+    @apply w-full border-collapse my-6;
+  }
+
+  .prose th {
+    @apply bg-muted p-3 text-left font-semibold border;
+  }
+
+  .prose td {
+    @apply p-3 border text-muted-foreground;
+  }
+</style>
