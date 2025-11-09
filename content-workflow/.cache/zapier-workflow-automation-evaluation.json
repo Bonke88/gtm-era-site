@@ -1,0 +1,127 @@
+{
+  "evaluations": {
+    "intentMatch": {
+      "articleA": {
+        "score": 8,
+        "reasoning": "Article A strongly matches search intent by providing enterprise-focused content with ROI calculations, pricing tiers, and practical implementation examples. However, it may be too advanced for beginners searching for basic workflow automation guidance.",
+        "examples": [
+          "Detailed ROI calculator with real formulas",
+          "Enterprise compliance frameworks (GDPR, HIPAA, SOX)",
+          "Case study with $34K lost pipeline from failed authentication"
+        ]
+      },
+      "articleB": {
+        "score": 9,
+        "reasoning": "Article B better matches the diverse search intent by covering beginner to enterprise needs with clearer progression. It provides the ROI calculator while maintaining accessibility for all user levels, similar to top-ranking Zapier.com articles.",
+        "examples": [
+          "Interactive JavaScript calculator code",
+          "Break-even analysis table for all business sizes",
+          "Clear progression from startup to enterprise scenarios"
+        ]
+      }
+    },
+    "depth": {
+      "articleA": {
+        "score": 9,
+        "reasoning": "Article A goes exceptionally deep with specific technical implementations, error handling patterns, and production-grade code examples. It provides unique insights from 150+ company implementations that aren't found in existing top 10 results.",
+        "examples": [
+          "Detailed GPT-4 optimization code with token cost analysis",
+          "Multi-step error handling architecture",
+          "Specific performance metrics: '2.3 hours vs 4-8 weeks deployment time'"
+        ]
+      },
+      "articleB": {
+        "score": 8,
+        "reasoning": "Article B provides good depth with practical examples and real numbers, but doesn't match Article A's technical detail in areas like AI implementation patterns and error handling specifics.",
+        "examples": [
+          "Comprehensive cost comparison table across platforms",
+          "Real-world case studies with quantified ROI",
+          "Migration strategies and vendor lock-in prevention"
+        ]
+      }
+    },
+    "readability": {
+      "articleA": {
+        "score": 6,
+        "reasoning": "Article A has engaging storytelling but becomes dense with technical details and long paragraphs. The narrative style, while compelling, may overwhelm readers looking for quick answers.",
+        "examples": [
+          "Opening story is engaging but 3 paragraphs before getting to value",
+          "Dense technical sections like AI integration lack clear breaks",
+          "Some paragraphs exceed 150 words"
+        ]
+      },
+      "articleB": {
+        "score": 8,
+        "reasoning": "Article B maintains better scannability with shorter paragraphs, clear bullet points, and well-structured tables. It balances technical depth with accessibility through progressive disclosure.",
+        "examples": [
+          "Clear 'What You'll Learn' bullets upfront",
+          "Well-formatted tables for pricing comparisons",
+          "Shorter paragraphs with better visual hierarchy"
+        ]
+      }
+    },
+    "eeat": {
+      "articleA": {
+        "score": 9,
+        "reasoning": "Article A demonstrates exceptional expertise through specific client experiences, technical implementations, and learned lessons. The author's experience with 150+ implementations provides strong authority signals.",
+        "examples": [
+          "'I've implemented Zapier automation for over 150 companies'",
+          "Specific error scenarios with exact costs: '$34K in pipeline'",
+          "Production-grade code with detailed comments"
+        ]
+      },
+      "articleB": {
+        "score": 8,
+        "reasoning": "Article B shows strong E-E-A-T through specific case studies and official source citations, but lacks the personal authority signals and depth of real-world experience that Article A provides.",
+        "examples": [
+          "Cites Deloitte 2023 and Gartner 2024 reports",
+          "Includes specific case studies with real numbers",
+          "Acknowledges limitations: 'Assumptions provided for illustration'"
+        ]
+      }
+    },
+    "technicalSEO": {
+      "articleA": {
+        "score": 8,
+        "reasoning": "Article A has proper technical SEO structure but the meta description is slightly long and some sections could benefit from better H3 usage for long technical content.",
+        "examples": [
+          "Valid frontmatter with all required fields",
+          "Good H2 structure but missing H3s in long sections",
+          "Strong keyword usage throughout"
+        ]
+      },
+      "articleB": {
+        "score": 9,
+        "reasoning": "Article B has excellent technical SEO with perfect heading hierarchy, appropriate meta description length, and better structured content for crawling and indexing.",
+        "examples": [
+          "Perfect H1→H2→H3 hierarchy throughout",
+          "Meta description under 160 characters",
+          "Clean table formatting for featured snippets"
+        ]
+      }
+    }
+  },
+  "weightedScores": {
+    "articleA": 7.85,
+    "articleB": 8.35
+  },
+  "winner": "B",
+  "winnerReasoning": "Article B wins with a weighted score of 8.35 vs 7.85. The decisive factors were superior search intent match (40% weight) and better readability (15% weight). While Article A provides deeper technical content and stronger personal expertise signals, Article B's broader appeal and cleaner structure make it more likely to satisfy the diverse search intent for 'zapier workflow automation' and achieve higher engagement metrics.",
+  "losingArticleStrengths": [
+    "Article A's storytelling approach with specific failure scenarios ($34K lost pipeline) creates stronger emotional engagement",
+    "Article A provides more advanced technical implementations with production-ready code examples",
+    "Article A's personal authority from 150+ implementations provides stronger trust signals",
+    "Article A goes deeper into AI integration patterns with specific cost optimizations",
+    "Article A includes more sophisticated error handling and monitoring strategies"
+  ],
+  "synthesisSuggestions": [
+    "Use Article B's structure and progression as the foundation for better search intent match",
+    "Replace Article B's generic introduction with Article A's compelling failure story",
+    "Incorporate Article A's production-grade code examples into Article B's AI integration section",
+    "Add Article A's specific cost optimization techniques (token usage, prompt design) to Article B's AI section",
+    "Include Article A's error handling patterns as an advanced section in Article B",
+    "Maintain Article B's table formatting and visual hierarchy throughout",
+    "Combine Article A's personal authority statements with Article B's official source citations",
+    "Use Article B's shorter paragraph style but include Article A's specific metrics and numbers"
+  ]
+}

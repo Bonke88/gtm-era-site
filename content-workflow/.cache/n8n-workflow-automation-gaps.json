@@ -1,0 +1,92 @@
+{
+  "gaps": [
+    {
+      "gap": "No comprehensive pricing comparison or total cost of ownership analysis for different n8n deployment scenarios",
+      "evidence": [
+        "n8n.io homepage mentions pricing but doesn't break down self-hosted vs cloud costs",
+        "Hostinger tutorial focuses on VPS hosting but lacks cost comparison with n8n Cloud",
+        "FreeCodeCamp guide mentions self-hosting but no analysis of infrastructure costs vs convenience",
+        "Hatchworks article discusses implementation but ignores ongoing operational costs"
+      ],
+      "opportunityScore": 9,
+      "reasoning": "Cost is a primary decision factor for businesses choosing automation tools. A detailed TCO analysis comparing self-hosted, cloud, and hybrid approaches would be highly valuable for decision-makers."
+    },
+    {
+      "gap": "Missing detailed troubleshooting guide for common n8n workflow failures and debugging techniques",
+      "evidence": [
+        "Medium article mentions 'workflow consists of nodes' but no troubleshooting when nodes fail",
+        "FreeCodeCamp shows building workflows but no guidance on debugging execution failures",
+        "Hatchworks mentions '48-hour build' but doesn't detail obstacles encountered or solutions",
+        "n8n features page mentions 'fast iteration' but no specific debugging methodologies"
+      ],
+      "opportunityScore": 8,
+      "reasoning": "Users frequently encounter workflow failures. A comprehensive debugging guide would solve real pain points and establish authority in practical implementation."
+    },
+    {
+      "gap": "No security best practices guide for n8n workflows handling sensitive data and API credentials",
+      "evidence": [
+        "n8n homepage mentions 'secure deployments' but no specific security configurations",
+        "GitHub page shows fair-code license but lacks security implementation details",
+        "Hostinger tutorial covers basic setup but no security hardening steps",
+        "Medium workflow example processes data but no discussion of data security measures"
+      ],
+      "opportunityScore": 9,
+      "reasoning": "Security is critical for business automation. Detailed security practices would target enterprise users and technical teams concerned with compliance."
+    },
+    {
+      "gap": "Absence of performance optimization strategies for complex n8n workflows at enterprise scale",
+      "evidence": [
+        "FreeCodeCamp focuses on beginner workflows but no scaling considerations",
+        "n8n features page mentions 'sophisticated enough to scale' but no specific optimization techniques",
+        "Medium example shows basic workflow but no performance tuning for high-volume processing",
+        "Hatchworks covers implementation but not optimization for production environments"
+      ],
+      "opportunityScore": 8,
+      "reasoning": "Enterprise users need guidance on optimizing workflows for high-volume, production environments. This targets high-value commercial search intent."
+    },
+    {
+      "gap": "No comprehensive integration testing and CI/CD pipeline setup guide for n8n workflows",
+      "evidence": [
+        "GitHub page shows development activity but no testing methodologies for workflows",
+        "n8n features page mentions 'fast iteration' but no formal testing processes",
+        "Medium workflow example shows manual testing but no automated testing strategies",
+        "FreeCodeCamp guide covers building but not testing or deployment pipelines"
+      ],
+      "opportunityScore": 7,
+      "reasoning": "DevOps teams need guidance on testing and deploying n8n workflows systematically. This fills a gap for technical implementation teams."
+    },
+    {
+      "gap": "Missing industry-specific workflow templates with detailed implementation guides beyond generic use cases",
+      "evidence": [
+        "Reddit discussion mentions 'household, meal planning' but lacks business-specific examples",
+        "YouTube video promises '10 workflows' but content not accessible for analysis",
+        "n8n homepage shows generic 'IT Ops, Sec Ops' but no detailed industry workflows",
+        "Hostinger covers basic use cases but no vertical-specific implementations"
+      ],
+      "opportunityScore": 8,
+      "reasoning": "Industry-specific templates would capture long-tail searches for 'n8n for healthcare', 'n8n for finance', etc., targeting specialized business needs."
+    },
+    {
+      "gap": "No detailed comparison of n8n vs major competitors (Zapier, Make, Power Automate) with migration guides",
+      "evidence": [
+        "n8n homepage positions against generic 'automation platforms' but no specific comparisons",
+        "FreeCodeCamp mentions 'flexibility and simplicity' but no competitive analysis",
+        "Hatchworks discusses tool choice briefly but no comprehensive comparison",
+        "All articles assume n8n choice is made rather than helping with selection"
+      ],
+      "opportunityScore": 9,
+      "reasoning": "Users actively compare automation platforms. A detailed comparison with migration guides would capture high-intent commercial searches."
+    },
+    {
+      "gap": "Lack of AI workflow complexity beyond basic examples - no multi-agent orchestration or advanced AI integration patterns",
+      "evidence": [
+        "n8n homepage mentions 'AI agents' but no complex orchestration examples",
+        "Medium article mentions 'AI nodes' and 'LLMs' but only basic integration",
+        "FreeCodeCamp covers 'AI-driven automations' but stays surface-level",
+        "n8n features shows 'AI capabilities' but no advanced implementation patterns"
+      ],
+      "opportunityScore": 8,
+      "reasoning": "AI workflow automation is trending. Advanced AI integration examples would capture searches for complex AI automation use cases."
+    }
+  ]
+}

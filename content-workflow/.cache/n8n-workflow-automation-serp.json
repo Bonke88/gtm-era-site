@@ -1,0 +1,78 @@
+{
+  "keyword": "n8n workflow automation",
+  "location": "United States",
+  "language": "en",
+  "fetchedAt": "2025-11-08T19:10:56.151Z",
+  "results": [
+    {
+      "position": 1,
+      "url": "https://n8n.io/",
+      "title": "AI Workflow Automation Platform & Tools - n8n",
+      "description": "n8n is a workflow automation platform that uniquely combines AI capabilities with business process automation, giving technical teams the flexibility of ...",
+      "domain": "n8n.io"
+    },
+    {
+      "position": 2,
+      "url": "https://github.com/n8n-io",
+      "title": "n8n - Workflow Automation",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "domain": "github.com"
+    },
+    {
+      "position": 3,
+      "url": "https://www.reddit.com/r/n8n/comments/16hhram/n8n_workflow_and_use_cases/",
+      "title": "N8N WORKFLOW AND USE CASES : r/n8n",
+      "description": "I use n8n a lot in the areas of household, meal planning, health, work (including accounting), security and networking/socializing.",
+      "domain": "www.reddit.com"
+    },
+    {
+      "position": 4,
+      "url": "https://hatchworks.com/blog/ai-agents/no-code-workflow-automation-with-n8n/",
+      "title": "No-Code Workflow Automation with n8n from Scratch",
+      "description": "May 30, 2025 — See how a beginner tackled Automation with n8n. Learn how No-Code Workflow tools can unlock fast results—even with no coding background.",
+      "domain": "hatchworks.com"
+    },
+    {
+      "position": 5,
+      "url": "https://www.freecodecamp.org/news/a-beginners-guide-to-automation-with-n8n/",
+      "title": "A Beginner's Guide to Automation with n8n",
+      "description": "5 days ago — n8n lets you automate anything from simple tasks to complex systems using a visual interface. You can drag and connect nodes to create workflows ...",
+      "domain": "www.freecodecamp.org"
+    },
+    {
+      "position": 6,
+      "url": "https://www.hostinger.com/tutorials/what-is-n8n",
+      "title": "What is n8n? Intro to a workflow automation tool",
+      "description": "n8n is a workflow automation tool that lets you schedule tasks and move data between many of the apps, tools, platforms, and services your team uses every day.",
+      "domain": "www.hostinger.com"
+    },
+    {
+      "position": 7,
+      "url": "https://medium.com/@syrom_85473/a-practical-n8n-workflow-example-from-a-to-z-part-1-use-case-learning-journey-and-setup-1f4efcfb81b1",
+      "title": "A practical n8n workflow example from A to Z — Part 1",
+      "description": "LLMs: part of n8n automation works with “AI nodes”. And these need to be connected with specific LLMs in order to be able to function properly.",
+      "domain": "medium.com"
+    },
+    {
+      "position": 8,
+      "url": "https://medium.com/@syrom_85473/a-practical-n8n-workflow-example-from-a-to-z-part-1-use-case-learning-journey-and-setup-1f4efcfb81b1",
+      "title": "A practical n8n workflow example from A to Z — Part 1",
+      "description": "The workflow consists of a sequence of nodes, with every node representing some sort of manipulation of or decision on data. So-called trigger ...",
+      "domain": "medium.com"
+    },
+    {
+      "position": 9,
+      "url": "https://n8n.io/features/",
+      "title": "Workflows App Automation Features from n8n.io",
+      "description": "Simple enough to ship in hours, sophisticated enough to scale. n8n lets you automate business processes without limits on your logic.",
+      "domain": "n8n.io"
+    },
+    {
+      "position": 10,
+      "url": "https://www.youtube.com/watch?v=PhVTDydFGo0",
+      "title": "10 n8n Workflows to Automate Your Entire Business!",
+      "description": "In this video I want to share with you 10 useful N and AI agent ideas and workflows that you can build to save you time now.",
+      "domain": "www.youtube.com"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { Card, CardContent } from '../../components/ui/card';
+import { Badge } from '../../components/ui/badge';
+import { Button } from '../../components/ui/button';
+
+export async function getStaticPaths() {
+  const playbooks = await getCollection('playbooks');
+  return playbooks.map(playbook => ({
+    params: { slug: playbook.slug },
+    props: { playbook }
+  }));
+}
+
+const { playbook } = Astro.props;
+const { Content } = await playbook.render();
+
+const howToSchema = {
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  name: playbook.data.title,
+  description: playbook.data.description,
+  totalTime: `PT${playbook.data.timeToImplement}M`
+};
+---
+
+<BaseLayout
+  title={playbook.data.title}
+  description={playbook.data.description}
+  article={true}
+  schema={howToSchema}
+>
+  <article class="py-28 lg:py-32">
+    <div class="container max-w-4xl">
+      <header class="mb-12 pb-8 border-b border-border">
+        <div class="flex gap-2 mb-6 flex-wrap">
+          <Badge variant="default">
+            {playbook.data.industry}
+          </Badge>
+          <Badge variant="secondary">
+            {playbook.data.automationType}
+          </Badge>
+          <Badge variant="outline">
+            {playbook.data.difficulty}
+          </Badge>
+        </div>
+
+        <h1 class="text-2xl tracking-tight md:text-4xl lg:text-5xl mb-6">
+          {playbook.data.title}
+        </h1>
+
+        <p class="text-muted-foreground leading-snug max-w-xl mb-8 text-balance">
+          {playbook.data.description}
+        </p>
+
+        <div class="flex items-center gap-6 text-sm text-muted-foreground flex-wrap">
+          <span class="flex items-center gap-1"><span aria-hidden="true">⏱️</span> {playbook.data.timeToImplement} minutes to implement</span>
+          <span class="flex items-center gap-1"><span aria-hidden="true">🛠️</span> Tools: {playbook.data.tools.join(', ')}</span>
+          <span class="flex items-center gap-1"><span aria-hidden="true">📅</span> Published {playbook.data.publishDate.toLocaleDateString()}</span>
+        </div>
+      </header>
+
+      <div class="prose prose-lg max-w-none">
+        <Content />
+      </div>
+
+      <Card className="mt-16 shadow-sm">
+        <CardContent className="p-6">
+          <h3 class="font-semibold text-lg mb-3 tracking-tight">Need Help Implementing This Playbook?</h3>
+          <p class="text-muted-foreground mb-6 text-sm leading-snug">
+            Our team can build this complete solution for you. From setup to deployment in your environment.
+          </p>
+          <Button asChild size="lg">
+            <a href="/#contact">Get Started</a>
+          </Button>
+        </CardContent>
+      </Card>
+    </div>
+  </article>
+</BaseLayout>

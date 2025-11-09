@@ -1,0 +1,21 @@
+{
+  "keyword": "n8n workflow automation",
+  "type": "guide",
+  "slug": "n8n-workflow-automation",
+  "startTime": "2025-11-08T19:10:37.327Z",
+  "completedSteps": [
+    "serp-analysis",
+    "content-scraping",
+    "gap-identification",
+    "brief-generation"
+  ],
+  "currentStep": null,
+  "artifacts": {
+    "serp-analysis": "cache/n8n-workflow-automation-serp.json",
+    "content-scraping": "cache/n8n-workflow-automation-scraped.json",
+    "gap-identification": "cache/n8n-workflow-automation-gaps.json",
+    "brief-generation": "cache/n8n-workflow-automation-brief.json"
+  },
+  "costs": {},
+  "metadata": {}
+}

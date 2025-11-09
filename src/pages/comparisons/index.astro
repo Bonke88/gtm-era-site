@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '../../components/ui/card';
+import { Badge } from '../../components/ui/badge';
+
+const comparisons = await getCollection('comparisons');
+const sortedComparisons = comparisons.sort((a, b) =>
+  b.data.publishDate.valueOf() - a.data.publishDate.valueOf()
+);
+---
+
+<BaseLayout
+  title="Tool Comparisons - RevOps Automation Guides"
+  description="Compare popular automation tools and platforms. Find the best solution for your RevOps workflows."
+>
+  <section class="py-28 lg:py-32">
+    <div class="container max-w-6xl">
+      <header class="mb-16 max-w-3xl">
+        <h1 class="text-2xl tracking-tight md:text-4xl lg:text-5xl mb-6">
+          Tool Comparisons
+        </h1>
+        <p class="text-muted-foreground leading-snug text-lg text-balance">
+          Detailed comparisons of automation platforms to help you choose the right tool for your RevOps workflows.
+        </p>
+      </header>
+
+      <div class="grid gap-6 md:grid-cols-2">
+        {sortedComparisons.map((comparison) => (
+          <a href={`/comparisons/${comparison.slug}`} class="block group">
+            <Card className="h-full transition-all hover:shadow-md">
+              <CardHeader>
+                <div class="flex gap-2 mb-3 flex-wrap">
+                  <Badge variant="default">{comparison.data.category}</Badge>
+                </div>
+                <CardTitle className="group-hover:text-primary transition-colors">
+                  {comparison.data.title}
+                </CardTitle>
+                <CardDescription className="mt-2">
+                  {comparison.data.description}
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <div class="flex items-center gap-2 text-sm text-muted-foreground">
+                  <span>⚖️ {comparison.data.tool1} vs {comparison.data.tool2}</span>
+                </div>
+              </CardContent>
+            </Card>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

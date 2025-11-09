@@ -1,0 +1,19 @@
+{
+  "keyword": "n8n workflow automation",
+  "slug": "n8n-workflow-automation",
+  "timestamp": "2025-11-08T19:13:27.649Z",
+  "costs": {
+    "total": 0.10949699999999998,
+    "byProvider": {
+      "openai": 0,
+      "anthropic": 0.10949699999999998
+    },
+    "byModel": {
+      "claude-sonnet-4-20250514": 0.10949699999999998
+    },
+    "byStep": {
+      "gap-identification": 0.06717899999999999,
+      "brief-generation": 0.042318
+    }
+  }
+}

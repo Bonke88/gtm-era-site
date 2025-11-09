@@ -1,0 +1,75 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Background } from '../components/Background';
+import { HeroDesignjoy } from '../components/blocks/hero-designjoy';
+import { HowItWorks } from '../components/blocks/how-it-works';
+import { OriginStory } from '../components/blocks/origin-story';
+import { MembershipBenefits } from '../components/blocks/membership-benefits';
+import { Testimonials } from '../components/blocks/testimonials';
+import { ServicesIncluded } from '../components/blocks/services-included';
+import { Pricing } from '../components/blocks/pricing';
+import { Guarantees } from '../components/blocks/guarantees';
+import { FAQ } from '../components/blocks/faq';
+import { FinalCTA } from '../components/blocks/final-cta';
+
+const organizationSchema = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "The Technical RevOps Partner",
+  url: "https://technicalrevopspartner.com",
+  description: "RevOps subscription service for growing companies. Expert implementation of Salesforce, HubSpot, Clay, n8n, and automation workflows.",
+  areaServed: ["US", "GB", "CA"],
+  knowsAbout: ["Revenue Operations", "Workflow Automation", "Data Enrichment", "AI Automation"],
+  serviceType: ["Consulting", "Implementation", "Automation"],
+  offers: {
+    "@type": "Offer",
+    name: "Monthly Club",
+    price: "4995",
+    priceCurrency: "USD",
+    priceSpecification: {
+      "@type": "UnitPriceSpecification",
+      price: "4995",
+      priceCurrency: "USD",
+      billingDuration: "P1M"
+    }
+  }
+};
+---
+
+<BaseLayout
+  title="TechRevOps - RevOps Subscriptions for Growing Companies"
+  description="RevOps subscriptions for growing companies. Pause or cancel anytime. Expert implementation of Salesforce, HubSpot, automations, and integrations. From strategy to deployment in days."
+  schema={organizationSchema}
+>
+  <Background client:load className="via-muted to-muted/80">
+    {/* Hero Section */}
+    <HeroDesignjoy client:load />
+
+    {/* How It Works - 3 Steps */}
+    <HowItWorks client:load />
+
+    {/* Origin Story */}
+    <OriginStory client:load />
+
+    {/* Membership Benefits - 6 Benefits Grid + Client Logos */}
+    <MembershipBenefits client:load />
+
+    {/* Testimonials */}
+    <Testimonials client:load />
+
+    {/* Services Included - Animated Tags */}
+    <ServicesIncluded client:load />
+
+    {/* Pricing */}
+    <Pricing client:load />
+
+    {/* Guarantees */}
+    <Guarantees client:load />
+
+    {/* FAQ */}
+    <FAQ client:load />
+
+    {/* Final CTA */}
+    <FinalCTA client:load />
+  </Background>
+</BaseLayout>

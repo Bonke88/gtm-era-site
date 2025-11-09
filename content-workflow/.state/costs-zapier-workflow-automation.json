@@ -1,0 +1,26 @@
+{
+  "keyword": "zapier workflow automation",
+  "slug": "zapier-workflow-automation",
+  "timestamp": "2025-11-08T21:30:23.690Z",
+  "costs": {
+    "total": 1.398878,
+    "byProvider": {
+      "openai": 0.510005,
+      "anthropic": 0.888873
+    },
+    "byModel": {
+      "claude-sonnet-4-20250514": 0.641133,
+      "o1": 0.301335,
+      "gpt-5": 0.20867,
+      "claude-opus-4-20250514": 0.24774000000000002
+    },
+    "byStep": {
+      "gap-identification": 0.074577,
+      "brief-generation": 0.047126999999999995,
+      "deep-research": 0.301335,
+      "dual-writing": 0.48863,
+      "evaluation": 0.24774000000000002,
+      "synthesis": 0.239469
+    }
+  }
+}

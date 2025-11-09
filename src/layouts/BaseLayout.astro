@@ -1,0 +1,85 @@
+---
+import SEO from '../components/seo/SEO.astro';
+import Analytics from '../components/seo/Analytics.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  ogImage?: string;
+  article?: boolean;
+  schema?: any;
+}
+
+const { title, description, ogImage, article, schema } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <SEO
+    title={title}
+    description={description}
+    ogImage={ogImage}
+    article={article}
+    schema={schema}
+  />
+  <!-- Google Fonts: DM Sans + Inter (matching Mainline typography) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400;1,9..40,500;1,9..40,600;1,9..40,700&family=Inter:ital,opsz,wght@0,14..32,400;0,14..32,500;0,14..32,600;1,14..32,400;1,14..32,500;1,14..32,600&display=swap" rel="stylesheet">
+  <Analytics />
+</head>
+<body>
+  <nav class="bg-background/70 absolute left-1/2 z-50 w-[min(90%,700px)] -translate-x-1/2 rounded-4xl border backdrop-blur-md transition-all duration-300 top-5 lg:top-12">
+    <div class="flex items-center justify-between px-6 py-3">
+      <a href="/" class="text-xl font-semibold text-foreground hover:opacity-75 transition-opacity">
+        TechRevOps
+      </a>
+      <div class="hidden md:flex gap-6 items-center">
+        <a href="/guides" class="text-sm font-medium transition-opacity hover:opacity-75">Guides</a>
+        <a href="/tools" class="text-sm font-medium transition-opacity hover:opacity-75">Tools</a>
+        <a href="/blog" class="text-sm font-medium transition-opacity hover:opacity-75">Resources</a>
+      </div>
+      <a href="#contact" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4 py-2">
+        Get Started
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <slot />
+  </main>
+
+  <footer class="pt-28 lg:pt-32">
+    <div class="container">
+      <div class="space-y-4 text-center mb-12">
+        <h2 class="text-2xl tracking-tight md:text-4xl lg:text-5xl">Ready to Transform Your RevOps?</h2>
+        <p class="text-muted-foreground mx-auto max-w-xl leading-snug text-balance">Expert automation implementation in 48 hours or less</p>
+        <div class="pt-4">
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-6">
+            Get Started
+          </a>
+        </div>
+      </div>
+
+      <div class="h-px bg-border max-w-[80%] mx-auto my-12"></div>
+
+      <nav class="flex flex-wrap justify-center gap-x-8 gap-y-4 pb-12">
+        <a href="/guides" class="text-sm transition-opacity hover:opacity-75">Guides</a>
+        <a href="/tools" class="text-sm transition-opacity hover:opacity-75">Tools</a>
+        <a href="/blog" class="text-sm transition-opacity hover:opacity-75">Resources</a>
+        <a href="/tools/automation-roi-calculator" class="text-sm transition-opacity hover:opacity-75">ROI Calculator</a>
+        <a href="/tools/stack-compatibility-audit" class="text-sm transition-opacity hover:opacity-75">Stack Audit</a>
+        <a href="/services/san-francisco/revops-automation-partner" class="text-sm transition-opacity hover:opacity-75">San Francisco</a>
+        <a href="/services/new-york/revops-automation-partner" class="text-sm transition-opacity hover:opacity-75">New York</a>
+        <a href="/services/boston/revops-automation-partner" class="text-sm transition-opacity hover:opacity-75">Boston</a>
+      </nav>
+
+      <div class="pb-8 text-center text-sm text-muted-foreground">
+        <p>&copy; 2025 Technical RevOps Partner. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

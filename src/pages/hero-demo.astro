@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { Hero7 } from '../components/blocks/modern-hero';
+
+const demoData = {
+  heading: "Your Technical Right-Hand for RevOps",
+  description: "Expert implementation of Claude Code, n8n, Clay, and modern automation workflows. From strategy to deployment in 48 hours.",
+  button: {
+    text: "Get Started",
+    url: "/#contact",
+  },
+  reviews: {
+    count: 50,
+    avatars: [
+      {
+        src: "https://www.shadcnblocks.com/images/block/avatar-1.webp",
+        alt: "RevOps Professional 1",
+      },
+      {
+        src: "https://www.shadcnblocks.com/images/block/avatar-2.webp",
+        alt: "RevOps Professional 2",
+      },
+      {
+        src: "https://www.shadcnblocks.com/images/block/avatar-3.webp",
+        alt: "RevOps Professional 3",
+      },
+      {
+        src: "https://www.shadcnblocks.com/images/block/avatar-4.webp",
+        alt: "RevOps Professional 4",
+      },
+      {
+        src: "https://www.shadcnblocks.com/images/block/avatar-5.webp",
+        alt: "RevOps Professional 5",
+      },
+    ],
+  },
+};
+---
+
+<BaseLayout
+  title="Hero Component Demo"
+  description="Demo of the modern hero component"
+>
+  <Hero7 {...demoData} client:load />
+</BaseLayout>

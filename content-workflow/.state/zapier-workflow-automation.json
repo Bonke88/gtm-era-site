@@ -1,0 +1,22 @@
+{
+  "keyword": "zapier workflow automation",
+  "type": "guide",
+  "slug": "zapier-workflow-automation",
+  "startTime": "2025-11-08T21:13:05.898Z",
+  "completedSteps": [
+    "serp-analysis",
+    "content-scraping",
+    "gap-identification",
+    "brief-generation",
+    "deep-research",
+    "dual-writing",
+    "evaluation",
+    "synthesis",
+    "finalization",
+    "publication"
+  ],
+  "currentStep": null,
+  "artifacts": {},
+  "costs": {},
+  "metadata": {}
+}
