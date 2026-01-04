@@ -47,7 +47,7 @@ Conduct thorough research on this topic. Think step-by-step and go deep. Don't s
 - **Be specific**: Use real numbers, tool names, exact configurations
 - **Be practical**: Focus on actionable information readers can use
 - **Be thorough**: Anticipate follow-up questions
-- **Be current**: Consider recent developments (2024-2025)
+- **Be current**: Consider recent developments ({{CURRENT_YEAR}})
 - **Think critically**: Analyze trade-offs, not just benefits
 
 ## Output Format

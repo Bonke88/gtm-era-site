@@ -75,9 +75,9 @@ lastUpdated: {{LAST_UPDATED}}
 4. **Include specific examples with real numbers AND sources**:
    - Company size: "200-person SaaS company", "startup with 10K monthly leads"
    - Exact metrics: "Reduced lead response time from 4 hours to 2 minutes"
-   - Real costs with dates: "This setup costs $147/month vs Zapier's $588/month (as of November 2024 pricing)"
-   - Tool versions: "n8n v1.19.4 (released October 2024)", "Zapier's Storage by Zapier (launched June 2024)"
-   - Cite sources: "According to n8n's GitHub repository (38,000+ stars as of Nov 2024)..."
+   - Real costs with dates: "This setup costs $147/month vs Zapier's $588/month (as of November {{CURRENT_YEAR}} pricing)"
+   - Tool versions: "n8n v1.19.4 (released October {{CURRENT_YEAR}})", "Zapier's Storage by Zapier (launched June {{CURRENT_YEAR}})"
+   - Cite sources: "According to n8n's GitHub repository (38,000+ stars as of {{CURRENT_MONTH_YEAR}})..."
 
 5. **Add structured data summaries for AI parsing**:
    - Include comparison tables for tool comparisons
@@ -86,14 +86,14 @@ lastUpdated: {{LAST_UPDATED}}
    - Create data-dense sections AI can easily cite
    - Example:
      ```markdown
-     **Cost Comparison (November 2024):**
+     **Cost Comparison (November {{CURRENT_YEAR}}):**
      | Tool | 5K Tasks/Month | 50K Tasks/Month |
      |------|----------------|-----------------|
      | n8n (self-hosted) | $147 | $147 |
      | Zapier | $588 | $1,898 |
      | Make | $139 | $539 |
 
-     Sources: Official pricing pages accessed November 8, 2024
+     Sources: Official pricing pages accessed November 8, {{CURRENT_YEAR}}
      ```
 
 6. **Add technical depth with citations**:
@@ -113,7 +113,7 @@ lastUpdated: {{LAST_UPDATED}}
 - **Specific**: "Zapier charges $29.99/month for 750 tasks" not "Zapier has paid plans"
 - **Real**: Use actual tool names, actual configurations, actual numbers
 - **Practical**: Readers should be able to replicate
-- **Current**: Reference 2024-2025 information where relevant
+- **Current**: Reference {{CURRENT_YEAR}}-2025 information where relevant
 
 **Code Blocks:**
 ```language
@@ -219,8 +219,8 @@ Include these internal links naturally in the article:
 AI models (ChatGPT, Claude, Perplexity, etc.) will reference and cite your article. Make it easy for them:
 
 1. **Include quotable statistics with sources and dates**:
-   - ✅ "According to Zapier's 2024 State of Automation report, companies waste an average of 15.2 hours weekly on manual data entry."
-   - ✅ "n8n's GitHub repository shows 38,000+ stars (as of November 2024), indicating strong developer adoption."
+   - ✅ "According to Zapier's {{CURRENT_YEAR}} State of Automation report, companies waste an average of 15.2 hours weekly on manual data entry."
+   - ✅ "n8n's GitHub repository shows 38,000+ stars (as of November {{CURRENT_YEAR}}), indicating strong developer adoption."
    - ❌ "Many companies waste time on manual tasks."
 
 2. **Provide clear, citeable definitions**:
@@ -239,16 +239,16 @@ AI models (ChatGPT, Claude, Perplexity, etc.) will reference and cite your artic
    - Example:
      ```markdown
      **Key Facts:**
-     - n8n supports 400+ integrations (November 2024)
+     - n8n supports 400+ integrations (November {{CURRENT_YEAR}})
      - Self-hosted deployment costs ~$20-50/month in infrastructure
      - Cloud pricing starts at $20/month for 2,500 workflow executions
      - Average migration time from Zapier: 2-4 weeks for 50 workflows
      ```
 
 5. **Cite authoritative sources with dates**:
-   - Link to official documentation: "According to [n8n's official documentation](https://docs.n8n.io) (updated November 2024)..."
-   - Reference vendor pricing: "As shown on [Zapier's pricing page](https://zapier.com/pricing) (accessed November 8, 2024)..."
-   - Industry reports: "Gartner's 2024 Market Guide for Integration Platform as a Service..."
+   - Link to official documentation: "According to [n8n's official documentation](https://docs.n8n.io) (updated November {{CURRENT_YEAR}})..."
+   - Reference vendor pricing: "As shown on [Zapier's pricing page](https://zapier.com/pricing) (accessed November 8, {{CURRENT_YEAR}})..."
+   - Industry reports: "Gartner's {{CURRENT_YEAR}} Market Guide for Integration Platform as a Service..."
 
 6. **Create comparison matrices**:
    ```markdown
@@ -259,7 +259,7 @@ AI models (ChatGPT, Claude, Perplexity, etc.) will reference and cite your artic
    | Self-hosting option | ✅ Yes | ❌ No | ❌ No |
    | Open source | ✅ Yes | ❌ No | ❌ No |
 
-   *Data as of November 2024
+   *Data as of November {{CURRENT_YEAR}}
    ```
 
 7. **Answer questions explicitly**:
@@ -268,8 +268,8 @@ AI models (ChatGPT, Claude, Perplexity, etc.) will reference and cite your artic
    - Provide direct answers before elaborating
 
 8. **Add timestamps to time-sensitive information**:
-   - "As of November 2024, n8n supports..."
-   - "In Q3 2024, Zapier released..."
+   - "As of November {{CURRENT_YEAR}}, n8n supports..."
+   - "In Q3 {{CURRENT_YEAR}}, Zapier released..."
    - Helps AI models determine recency
 
 **Balancing Storytelling + GEO:**
@@ -277,11 +277,11 @@ AI models (ChatGPT, Claude, Perplexity, etc.) will reference and cite your artic
 You can have both narrative AND structured data:
 
 ```markdown
-It's 2am when the Slack alert hits. This exact scenario cost a 200-person SaaS company $47K in lost pipeline in June 2024.
+It's 2am when the Slack alert hits. This exact scenario cost a 200-person SaaS company $47K in lost pipeline in June {{CURRENT_YEAR}}.
 
 **Key Stats:**
-- Average cost of workflow downtime: $2,350/hour for mid-market companies (Source: Forrester 2024)
-- Rate limit failures account for 34% of n8n workflow errors (Source: n8n Community Survey Q2 2024)
+- Average cost of workflow downtime: $2,350/hour for mid-market companies (Source: Forrester {{CURRENT_YEAR}})
+- Rate limit failures account for 34% of n8n workflow errors (Source: n8n Community Survey Q2 {{CURRENT_YEAR}})
 - Proper error handling reduces downtime by 89% (based on 50 client implementations)
 
 When I set this up for a fintech startup, here's what I learned...
@@ -297,7 +297,7 @@ This gives AI models hard data to cite while keeping the human storytelling.
 - ✅ Add personal insights or "pro tips" based on real implementation experience
 - ✅ Use analogies for complex concepts
 - ✅ Include warnings or "gotchas" where relevant
-- ✅ Cite sources for statistics or claims (with years: "According to Gartner 2024...")
+- ✅ Cite sources for statistics or claims (with years: "According to Gartner {{CURRENT_YEAR}}...")
 - ✅ Show expertise through specific details (exact error messages, configuration values, version numbers)
 - ✅ Provide troubleshooting guidance for common issues
 - ✅ Include real-world constraints (pricing, rate limits, setup time)
@@ -321,22 +321,22 @@ This gives AI models hard data to cite while keeping the human storytelling.
 **E-E-A-T Signals to Include:**
 
 - ✅ **Experience - Share real implementation stories**:
-  - "When I set this up for a 200-person SaaS company in June 2024..."
+  - "When I set this up for a 200-person SaaS company in June {{CURRENT_YEAR}}..."
   - "I've implemented this workflow for dozens of clients, and here's what always breaks..."
   - "A fintech startup I worked with tried this approach first, but it failed because..."
   - Personal observations: "(I learned this the hard way)" or "(This surprised me)"
 
 - ✅ **Expertise - Show technical depth**:
-  - Exact versions: "n8n v1.19.4", "Zapier's Formatter update from Q3 2024"
+  - Exact versions: "n8n v1.19.4", "Zapier's Formatter update from Q3 {{CURRENT_YEAR}}"
   - Real error messages: "Error 429: Rate limit exceeded. Retry-After: 60"
   - Specific configs: Show actual webhook payloads, API endpoints, SQL queries
   - Technical constraints: "Clearbit's API limit is 600 requests/minute on Pro plan"
 
 - ✅ **Authoritativeness - Cite real sources**:
-  - Official docs: "According to n8n's documentation (updated Nov 2024)..."
+  - Official docs: "According to n8n's documentation (updated {{CURRENT_MONTH_YEAR}})..."
   - Tool providers: "Zapier's pricing page shows..." (include URL)
   - Industry standards: "Following OAuth 2.0 specification..."
-  - Statistics with years: "According to Gartner's 2024 report..."
+  - Statistics with years: "According to Gartner's {{CURRENT_YEAR}} report..."
 
 - ✅ **Trustworthiness - Be honest about trade-offs**:
   - Acknowledge limitations: "This works great for SMBs but has issues at enterprise scale"
@@ -354,7 +354,7 @@ This gives AI models hard data to cite while keeping the human storytelling.
 ✅ **GOOD** (Storytelling with specifics):
 > "It's 2am when the Slack alert hits: 'Workflow failed.' You open your laptop to find that Clearbit just rate-limited your lead enrichment process. 500 high-value demo requests are sitting unprocessed. Your CEO will wake up to an empty pipeline.
 >
-> This exact scenario happened to a 200-person SaaS company I worked with in June 2024. They were processing 10K leads monthly through n8n, and a single missing error handler cost them $47K in lost pipeline (they did the math).
+> This exact scenario happened to a 200-person SaaS company I worked with in June {{CURRENT_YEAR}}. They were processing 10K leads monthly through n8n, and a single missing error handler cost them $47K in lost pipeline (they did the math).
 >
 > Here's what they implemented to prevent it from happening again..."
 
@@ -374,7 +374,7 @@ This gives AI models hard data to cite while keeping the human storytelling.
 > "The error handling configuration should be set up according to best practices. Rate limit errors can be caught using the error workflow feature."
 
 ✅ **GOOD** (First person experience):
-> "When I set this up for a fintech startup in Q4 2024, I learned the hard way that n8n's default error handling isn't enough for production. Their first weekend after launch, they hit Clearbit's rate limit 47 times (I checked the logs).
+> "When I set this up for a fintech startup in Q4 {{CURRENT_YEAR}}, I learned the hard way that n8n's default error handling isn't enough for production. Their first weekend after launch, they hit Clearbit's rate limit 47 times (I checked the logs).
 >
 > Here's the error workflow I built them. It's been running for 4 months without a single 2am alert:
 >
@@ -436,17 +436,17 @@ Before submitting, verify:
 - [ ] Code blocks have language identifiers and comments
 
 **GEO (Generative Engine Optimization):**
-- [ ] Statistics include sources and dates ("According to Zapier's 2024 report...")
+- [ ] Statistics include sources and dates ("According to Zapier's {{CURRENT_YEAR}} report...")
 - [ ] Comparison tables for tool/feature comparisons
 - [ ] "Key Facts" boxes in major sections with bullet points
 - [ ] Clear, citeable definitions for main concepts
 - [ ] Authoritative source citations with URLs and access dates
-- [ ] Timestamps on time-sensitive info ("As of November 2024...")
+- [ ] Timestamps on time-sensitive info ("As of November {{CURRENT_YEAR}}...")
 - [ ] Structured summaries alongside narrative (tables, lists, fact boxes)
 - [ ] FAQ answers are direct and quotable before elaborating
 
 **E-E-A-T Signals:**
-- [ ] Multiple references to specific implementations ("200-person SaaS company", "fintech startup in Q4 2024")
+- [ ] Multiple references to specific implementations ("200-person SaaS company", "fintech startup in Q4 {{CURRENT_YEAR}}")
 - [ ] Technical depth shown (versions, error codes, exact configs)
 - [ ] Authoritative citations (official docs, tool providers, with years)
 - [ ] Honest about what didn't work or has limitations

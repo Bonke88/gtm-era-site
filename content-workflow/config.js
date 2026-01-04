@@ -12,7 +12,13 @@ const __dirname = dirname(__filename);
 // Load environment variables
 dotenv.config({ path: join(__dirname, '..', '.env.local') });
 
+// Dynamic current year for content recency (ensures articles reference correct year)
+const currentYear = new Date().getFullYear();
+
 export default {
+  // Current year for content (e.g., 2026 for headlines)
+  currentYear,
+
   // API Keys
   apis: {
     openai: process.env.OPENAI_API_KEY,
